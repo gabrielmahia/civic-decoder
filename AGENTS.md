@@ -7,7 +7,7 @@ the context needed to work reliably in this repository.
 
 Parliamentary accountability. Data: Mzalendo, Parliament of Kenya.
 
-**Live app:** https://civicdecoder.streamlit.app  
+**Live app:** https://macho-ya-wananchi.streamlit.app  
 **Portfolio:** https://gabrielmahia.github.io
 
 ## Structure
